@@ -1,1 +1,1 @@
-Welcome to the Endowment-Page wiki!
+This wiki contains all project documentation. Navigate using the sidebar menu.
